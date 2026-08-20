@@ -1,0 +1,1 @@
+function make(){let t=encodeURIComponent(text.value.trim());if(!t){out.textContent='Enter something first.';return}out.innerHTML=`<img alt="QR code" style="max-width:280px;width:100%;border-radius:14px" src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${t}"><p>QR generation uses an external public QR service.</p>`}
